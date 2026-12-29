@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090f18">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="referrer" content="no-referrer">
+<link rel="apple-touch-icon" href="./touch.png"><link rel="manifest" href="./manifest.webmanifest">
+<title>RiftPulse</title></head>
+<body style="margin:0;background:#090f18"><div id="startup" style="font:16px system-ui;color:white;text-align:center;padding:28vh 22px 0">
+<strong style="color:#53e5b9;font-size:26px">RiftPulse</strong>
+<p id="status">Opening RiftPulse...</p>
+<div id="rescue" hidden><a href="./" style="color:#53e5b9">Retry</a></div></div>
+<script>
+window.__riftSource = "demo";
+function recovery(message) {
+ if(document.getElementById('startup').hidden)return;
+ document.getElementById('status').textContent=message;
+ document.getElementById('rescue').hidden=false;
+}
+window.addEventListener('error',function(){ recovery('Safari could not start the preview. Try refreshing.'); });
+setTimeout(function(){ recovery('The app is taking longer than expected.'); },8000);
+</script>
+<div id="root"></div><script type="module" src="./main.tsx"></script></body></html>

@@ -1,0 +1,31 @@
+.account,.community button {border:1px solid var(--line);background:var(--card2);border-radius:10px;padding:8px 13px;font-weight:600;font-size:.86rem}
+.account {position:absolute;right:54px;top:max(8px,env(safe-area-inset-top));max-width:34vw;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--accent)}
+.community button:hover,.community button[aria-pressed=true],.account:hover {border-color:var(--accent);color:var(--accent)}
+.community button.primary {background:var(--accent);color:var(--bg)}
+.community button:disabled {opacity:.55}
+.auth {background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:20px;width:min(390px,94vw);padding:24px}
+.auth::backdrop {background:#060911d9}
+.auth .close {float:right}
+.auth h2,.community article b,.return {color:var(--accent)}
+.community form {display:grid;gap:12px;margin:18px 0}
+.community input,.community textarea {display:block;margin-top:5px;width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;color:inherit;background:var(--bg);font:inherit;outline-color:var(--accent)}
+.community textarea {min-height:96px;resize:vertical}
+.community small {color:var(--muted)}
+.community [role=alert] {color:#ff939c}
+.community .actions {display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.community article {padding:18px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.community article p {white-space:pre-wrap}
+.moment.card {border-top:4px solid;margin:18px 0}
+.moment h2,.auth h2 {margin-top:0}
+.moment .play-detail {margin:0;flex-wrap:wrap}
+.timeline li.play .chev {color:var(--accent);font-size:1.2rem}
+
+.community .nested {margin-left:clamp(8px,4vw,36px);padding:12px 0 12px 16px;border-left:2px solid var(--line);border-top:none}
+.community article p {margin:8px 0;line-height:1.5}
+.community .reply-target,.community article label {color:var(--accent);font-size:.9rem}
+.community article textarea {color:var(--fg)}
+.community .responses {display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.community .responses button {padding:6px 10px}
+.community .responses small {margin-right:auto}
+.community .responses .remove {margin-left:auto;color:var(--muted);background:transparent;border-color:transparent}
+.community .responses .remove:hover {color:#ff939c}
