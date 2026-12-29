@@ -1,5 +1,7 @@
 # RiftPulse Mobile Showcase
 
+Note: This is a public showcase, not the actual RiftPulse application. All match data, player statistics, and fantasy rankings are simulated mock data for demonstration purposes.
+
 RiftPulse is a mobile-first League of Legends esports companion. Browse match dates, switch between games and team stats, follow play-by-play, and explore player performance and fantasy rankings by role.
 
 This public showcase comes from the latest private beta. It runs on simulated matches without credentials or backend setup. Accounts, discussion writes, and release controls are available in the private beta.
