@@ -8,6 +8,8 @@ This public showcase comes from the latest private beta. It runs on simulated ma
 | --- | --- |
 | ![Match schedule](matches-preview.png) | ![Fantasy rankings](fantasy-preview.png) |
 
+[Try the live demo](https://tylersnow-dev.github.io/riftpulse-showcase/) in your browser.
+
 ## Run locally
 
 Use Node.js 22.12 or newer.
